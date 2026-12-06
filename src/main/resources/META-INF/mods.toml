@@ -1,1 +1,28 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
 
+[[mods]]
+modId="cmdkeys"
+version="1.0.0"
+displayName="CmdKeys"
+authors="Itz_Peow"
+credits="Created by Itz_Peow"
+description='''
+Bind chat commands to keys, with layers and an in-game editor. Client-side only. Created by Itz_Peow.
+'''
+displayTest="IGNORE_SERVER_VERSION"
+
+[[dependencies.cmdkeys]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.cmdkeys]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="CLIENT"
